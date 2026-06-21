@@ -1,0 +1,125 @@
+body{
+    font-family:'Poppins',sans-serif;
+    background:#FFF8F5;
+    color:#4A4A4A;
+}
+
+/* Header lebih elegan */
+header{
+    background:linear-gradient(135deg,#D8B4A0,#EFD3D7);
+    color:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 10%;
+    border-bottom-left-radius:30px;
+    border-bottom-right-radius:30px;
+    box-shadow:0 4px 15px rgba(0,0,0,0.1);
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+    font-weight:600;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#7C5C58;
+}
+
+/* Hero */
+.hero{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:70px;
+    padding:100px 10%;
+}
+
+.hero img{
+    width:260px;
+    height:260px;
+    border-radius:50%;
+    border:8px solid #D8B4A0;
+    box-shadow:0 10px 25px rgba(216,180,160,0.4);
+}
+
+.hero-right h1{
+    font-size:45px;
+    color:#A26769;
+}
+
+.hero button{
+    margin-top:20px;
+    padding:12px 30px;
+    background:#A26769;
+    color:white;
+    border:none;
+    border-radius:50px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.hero button:hover{
+    transform:scale(1.05);
+}
+
+/* Section */
+section{
+    padding:80px 10%;
+}
+
+h2{
+    text-align:center;
+    margin-bottom:40px;
+    color:#A26769;
+}
+
+/* Skill */
+.skill{
+    margin-bottom:25px;
+}
+
+.bar{
+    background:#EADDD7;
+    height:15px;
+    border-radius:20px;
+}
+
+.bar span{
+    display:block;
+    height:15px;
+    background:#A26769;
+    border-radius:20px;
+}
+
+/* Project */
+.project-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.project-card{
+    background:white;
+    padding:25px;
+    border-radius:20px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.08);
+    border-top:5px solid #D8B4A0;
+    transition:0.3s;
+}
+
+.project-card:hover{
+    transform:translateY(-10px);
+}
+
+/* Footer */
+footer{
+    background:#A26769;
+    color:white;
+    text-align:center;
+    padding:25px;
+    margin-top:50px;
+}
